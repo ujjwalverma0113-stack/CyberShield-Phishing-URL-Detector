@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CyberShield Final</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>🛡 CyberShield</h1>
+<nav>
+<a href="#scanner">Scanner</a>
+<a href="#learn">Learn</a>
+<a href="#about">About</a>
+</nav>
+<button id="themeBtn">🌙</button>
+</header>
+
+<section class="hero">
+<h2>AI-Inspired Phishing URL Detector</h2>
+<p>Analyze suspicious URLs and improve cyber security awareness.</p>
+</section>
+
+<section id="scanner" class="card">
+<h2>Threat Scanner</h2>
+<input id="urlInput" placeholder="https://example.com">
+<button onclick="scanURL()">Analyze URL</button>
+<div class="bar"><div id="fill"></div></div>
+<h3 id="status">Waiting...</h3>
+<p id="score"></p>
+<ul id="reasons"></ul>
+</section>
+
+<section id="learn" class="card">
+<h2>Cyber Security Tips</h2>
+<ul>
+<li>Always use HTTPS websites.</li>
+<li>Never share OTPs or passwords.</li>
+<li>Verify email senders before clicking links.</li>
+<li>Enable Multi-Factor Authentication.</li>
+<li>Keep software updated.</li>
+</ul>
+<h3>Examples</h3>
+<p>✅ https://bank.com</p>
+<p>❌ http://secure-bank-login.free-offer.xyz</p>
+</section>
+
+<section id="about" class="card">
+<h2>Project</h2>
+<p>Developed using HTML, CSS and JavaScript for cyber security awareness.</p>
+<h3>Recent Scans</h3>
+<ul id="history"></ul>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
